@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#ed1b2f" />
-  <title>Ask Shirley — Singtel virtual assistant</title>
+  <title>Singtel AI Assistant</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -12,11 +12,11 @@
 </head>
 <body>
   <main class="page">
-    <section class="chat-shell" aria-label="Ask Shirley chatbot">
+    <section class="chat-shell" aria-label="Singtel AI Assistant chatbot">
       <header class="topbar">
         <div class="brand">
           <div class="avatar avatar-small" aria-hidden="true"><img src="assets/shirley-mascot.png" alt=""></div>
-          <div><h1>Ask Shirley</h1><p><i class="online-dot"></i> Singtel virtual assistant</p></div>
+          <div><h1>Singtel AI Assistant</h1><p><i class="online-dot"></i> Virtual assistant</p></div>
         </div>
         <div class="window-actions" aria-label="Window controls">
           <button class="icon-btn expand" aria-label="Expand chat" title="Expand chat"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5M3 8l6-6M21 8l-6-6M3 16l6 6M21 16l-6 6"/></svg></button>
@@ -29,25 +29,25 @@
         <div class="chat-content" id="messages" aria-live="polite">
           <div class="welcome-row">
             <div class="avatar avatar-large" aria-hidden="true"><img src="assets/shirley-mascot.png" alt=""></div>
-            <div class="welcome-card"><span class="eyebrow">HELLO THERE</span><p>I’m Shirley, your Singtel virtual assistant. Here to assist you with your query on our services!</p></div>
+            <div class="welcome-card"><span class="eyebrow">HELLO THERE</span><p>I’m your Singtel AI Assistant, here to help you with our services!</p></div>
           </div>
           <div class="suggestions" id="suggestions">
             <span class="suggestion-label">Try asking</span>
             <button class="suggestion" data-question="How do I redeem the Singtel AI Pass?">Redeem Singtel AI Pass <span>↗</span></button>
           </div>
-          <div class="intro-note"><span class="sparkle">✳</span><span><strong>Here to help</strong> · Shirley is ready for your questions.</span></div>
+          <div class="intro-note"><span class="sparkle">✳</span><span><strong>Here to help</strong> · Ready for your questions.</span></div>
         </div>
-        <div class="typing" id="typing" aria-label="Shirley is typing"><span></span><span></span><span></span></div>
+        <div class="typing" id="typing" aria-label="Assistant is typing"><span></span><span></span><span></span></div>
       </div>
 
       <form class="composer" id="composer">
         <label class="sr-only" for="prompt">Your message</label>
-        <textarea id="prompt" rows="1" placeholder="Ask Shirley anything…" autocomplete="off"></textarea>
+        <textarea id="prompt" rows="1" placeholder="Ask Singtel AI Assistant anything…" autocomplete="off"></textarea>
         <div class="composer-side"><span class="enter-hint">Enter to send</span><button class="send-btn" id="sendBtn" aria-label="Send message" disabled><svg viewBox="0 0 24 24"><path d="M3 11.5 21 3l-6.8 18-2.7-7.5L3 11.5Z"/><path d="m11.5 13.5 4-4"/></svg></button></div>
       </form>
       <footer><span>Virtual assistant <i></i></span></footer>
     </section>
-    <div class="page-caption"><img class="bottom-mascot" src="assets/shirley-mascot.png" alt=""><span>Shirley is here to help.</span><span class="caption-divider"></span><span>Ask about Singtel services</span></div>
+    <div class="page-caption"><img class="bottom-mascot" src="assets/shirley-mascot.png" alt=""><span>Singtel AI Assistant is here to help.</span><span class="caption-divider"></span><span>Ask about Singtel services</span></div>
   </main>
   <script src="app.js?v=guided-flow-2"></script>
 </body>
